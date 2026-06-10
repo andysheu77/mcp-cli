@@ -34,6 +34,9 @@ jobs:
           - target: aarch64-pc-windows-msvc
             os: windows-11-arm
             suffix: win-arm64
+          - target: x86_64-pc-windows-msvc
+            os: windows-latest
+            suffix: win-x64
           - target: x86_64-apple-darwin
             os: macos-latest
             suffix: darwin-x64
@@ -109,6 +112,7 @@ jobs:
             dist/mcp-cli-linux-x64
             dist/mcp-cli-linux-arm64
             dist/mcp-cli-win-arm64.exe
+            dist/mcp-cli-win-x64.exe
             dist/mcp-cli-darwin-x64
             dist/mcp-cli-darwin-arm64
             dist/checksums.txt
